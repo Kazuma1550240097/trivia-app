@@ -5,16 +5,62 @@
         "answer":"仲間と手をつないで寝ることがある。",
         "detail":"海藻を体に巻き付けて眠ることもある。",
         "genre":"動物",
-        "source":"確認中",
+        "source":"UC Davis Wildlife Health Center「Sea Otter Facts」https://whc.vetmed.ucdavis.edu/node/1111",
         "addedAt":"2026-11-25"
     },
     {
         "id":2,
         "question":"青い薔薇の花言葉が変化したのはなぜ？",
         "answer":"もともとは想像上の花だったが、バイオ技術により開発に成功したから。",
-        "detail":"薔薇には青色の色素を作る遺伝子がなく、従来の交配では咲かせられない＝「不可能」だったものが、パンジーの遺伝子を導入することで、開発に成功し、「夢かなう」「奇跡」に花言葉が変わっていった。",
+        "detail":"薔薇には青色の色素を作る遺伝子がなく、従来の交配では咲かせられない＝「不可能」だったものが、パンジーの遺伝子を導入することで、開発に成功し、「夢かなう」に花言葉が変わっていった。",
         "genre":"言葉",
-        "source":"確認中",
+        "source":"サントリー「青いバラ アプローズ 誕生ストーリー」https://www.suntory.co.jp/flower/applause/story/profile.html",
         "addedAt":"2026-11-25"
+    },
+    {
+        "id":3,
+        "question":"「十八番」を「おはこ」と読むのはなぜ？",
+        "answer":"歌舞伎の市川家が、得意な演目「歌舞伎十八番」の台本を箱に入れて保存していたからと言われている。",
+        "detail":"「歌舞伎十八番」は市川團十郎家に伝わる18の得意演目。『勧進帳』『助六』『暫』などがある。",
+        "genre":"言葉",
+        "source": "HugKum（小学館）「十八番と書いておはこと読むのはなぜ？」https://hugkum.sho.jp/808888",
+        "addedAt": "2026-12-09"
+    },
+    {
+        "id":4,
+        "question":"生まれたばかりの赤ちゃんの骨は、大人より多い？少ない？",
+        "answer":"多い。赤ちゃんの骨は約300個、大人は約206個。",
+        "detail": "成長するにつれて、いくつかの骨がくっついて1つになるため、数が減っていく。",
+        "genre":"人体",
+        "source": "ブリタニカ百科事典「What do babies have more of than adults?」https://www.britannica.com/one-good-fact/what-do-babies-have-more-of-than-adults",
+        "addedAt": "2026-12-09"
+    },
+    {
+        "id":5,
+        "question":"日本で最初の天気予報は、どんな内容だった？",
+        "answer":"「全国一般風ノ向キハ定リナシ 天気ハ変リ易シ 但シ雨天勝チ」",
+        "detail":"1884年6月1日に発表された。全国の予想をたった一文で表す、とても簡単なものだった。",
+        "genre":"日本史",
+        "source":"気象庁「最初の天気予報は何だったの？」https://www.jma.go.jp/jma/kids/kids/faq/a5_15.html",
+        "addedAt": "2026-12-09"
+    },
+    {
+        "id":6,
+        "question":"明治5年の12月が2日までだったのはなぜ？",
+        "answer":"政府が旧暦（太陰太陽暦）をやめて太陽暦に切り替えたため、12月3日が明治6年1月1日となった。",
+        "detail":"発表が11月9日と直前だったので、大きな混乱が起きた。",
+        "genre":"日本史",
+        "source":"山口県文書館「明治6年の太陽暦」https://archives.pref.yamaguchi.lg.jp/cms/wp-content/uploads/2025/08/4-2-3-005.pdf",
+        "addedAt": "2026-12-09"
+    },
+    {
+        "id":7,
+        "question":"百年戦争は、実際には何年続いた？",
+        "answer":"116年。",
+        "detail":"1337年から1453年まで、イングランドとフランスの間で断続的に続いた。「百年戦争」という名前は、19世紀になってから付けられた。",
+        "genre":"世界史",
+        "source": "World History Encyclopedia「Hundred Years' War」https://www.worldhistory.org/Hundred_Years'_War/",
+        "addedAt": "2026-12-09"
     }
+
 ]
