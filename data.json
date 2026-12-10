@@ -61,6 +61,23 @@
         "genre":"世界史",
         "source": "World History Encyclopedia「Hundred Years' War」https://www.worldhistory.org/Hundred_Years'_War/",
         "addedAt": "2026-12-09"
+    },
+    {
+        "id":8,
+        "question":"十二支の「酉」は、なぜこの漢字を使うのか？",
+        "answer":"鳥とは関係なく、「酉」はもともと酒を入れる容器の形を表す象形文字で、酒造りの時期にあたることから、十二支の「酉」に使われるようになった。",
+        "detail":"十二支はもともと1年の月を表す記号で、10番目の「酉」は10月を表す。10月1日が日本酒の日なのはこのため。",
+        "genre":"お酒",
+        "source":"日本酒造組合中央会 プレスリリース（2017年）https://www.atpress.ne.jp/news/137682/print",
+        "addedAt": "2026-12-11"
+    },
+    {
+        "id":9,
+        "question":"アルコール中毒の患者に、アルコールを投与する治療事例がある。それはなぜ？",
+        "answer":"アルコール（メタノール）中毒の患者に、アルコール（エタノール）を投与したから。",
+        "detail":"メタノールは体内でホルムアルデヒドや蟻酸に変化し、代謝されるときに毒性を発揮する。エタノールはメタノールよりもアルコール脱水素酵素に優先的に代謝されるため、メタノールの代謝を抑え、毒性の発現を防ぐことができる。",
+        "genre":"お酒",
+        "source": "UK Health Security Agency「Methanol: toxicological overview」https://www.gov.uk/government/publications/methanol-properties-incident-management-and-toxicology/methanol-toxicological-overview",
+        "addedAt": "2026-12-11"
     }
-
 ]
