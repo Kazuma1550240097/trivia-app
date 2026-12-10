@@ -10,6 +10,13 @@ body{
     display: flex;
     flex-direction: column;
 }
+#genre-select{
+    font-size: 16px;
+    padding: 8px 12px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    background-color: #fff;
+}
 #genre{
     font-size: 14px;
     color: #888;

@@ -5,16 +5,38 @@ const questionText = document.getElementById("question");
 const answerText = document.getElementById("answer");
 const detailText = document.getElementById("detail");
 const nextButton = document.getElementById("next");
+const genreSelect = document.getElementById("genre-select");
 let triviaList = [];
-let currentIndex = -1;
+let currentId = -1;
+
+function getFilteredList(){
+    if(genreSelect.value ==="all"){
+        return triviaList;
+    }
+    return triviaList.filter(function(trivia){
+        return trivia.genre === genreSelect.value;
+    });
+}
+
+function resetAnswer(){
+    showAnswerButton.hidden = false;
+    answerArea.hidden = true;
+}
 
 function showRandomTrivia(){
-    let index = Math.floor(Math.random() * triviaList.length);
-    while (index === currentIndex && triviaList.length > 1){
-        index = Math.floor(Math.random() * triviaList.length);
+    const list = getFilteredList();
+    if (list.length === 0){
+        genreText.textContent = "";
+        questionText.textContent = "このジャンルの雑学はまだありません";
+        showAnswerButton.hidden = true;
+        return;
     }
-    currentIndex = index;
-    const trivia = triviaList[index];
+    let index = Math.floor(Math.random() * list.length);
+    while (list[index].id === currentId && list.length > 1){
+        index = Math.floor(Math.random() * list.length);
+    }
+    const trivia = list[index];
+    currentId = trivia.id;
     genreText.textContent = trivia.genre;
     questionText.textContent = trivia.question;
     answerText.textContent = trivia.answer;
@@ -27,10 +49,14 @@ showAnswerButton.addEventListener("click", function () {
 });
 
 nextButton.addEventListener("click", function(){
+    resetAnswer();
     showRandomTrivia();
-    showAnswerButton.hidden = false;
-    answerArea.hidden = true;
 })
+
+genreSelect.addEventListener("change",function(){
+    resetAnswer();
+    showRandomTrivia();
+    })
 
 async function loadTrivia(){
     const response = await fetch("data.json");
