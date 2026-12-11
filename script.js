@@ -6,8 +6,13 @@ const answerText = document.getElementById("answer");
 const detailText = document.getElementById("detail");
 const nextButton = document.getElementById("next");
 const genreSelect = document.getElementById("genre-select");
+const splash = document.getElementById("splash");
 let triviaList = [];
 let currentId = -1;
+
+function hideSplash(){
+    splash.classList.add("hide");
+}
 
 function getFilteredList(){
     if(genreSelect.value ==="all"){
@@ -51,18 +56,22 @@ showAnswerButton.addEventListener("click", function () {
 nextButton.addEventListener("click", function(){
     resetAnswer();
     showRandomTrivia();
-})
+});
 
 genreSelect.addEventListener("change",function(){
     resetAnswer();
     showRandomTrivia();
-    })
+    });
 
 async function loadTrivia(){
     const response = await fetch("data.json");
     triviaList = await response.json();
     showRandomTrivia();
 }
+
+setTimeout(hideSplash, 2000);
+
+splash.addEventListener("click", hideSplash);
 
 loadTrivia();
 
