@@ -7,8 +7,11 @@ const detailText = document.getElementById("detail");
 const nextButton = document.getElementById("next");
 const genreSelect = document.getElementById("genre-select");
 const splash = document.getElementById("splash");
+const copyButton = document.getElementById("copy");
 let triviaList = [];
 let currentId = -1;
+let currentTrivia = null;
+const appUrl = "https://kazuma1550240097.github.io/trivia-app/";
 
 function hideSplash(){
     splash.classList.add("hide");
@@ -42,6 +45,7 @@ function showRandomTrivia(){
     }
     const trivia = list[index];
     currentId = trivia.id;
+    currentTrivia = trivia;
     genreText.textContent = trivia.genre;
     questionText.textContent = trivia.question;
     answerText.textContent = trivia.answer;
@@ -51,6 +55,19 @@ function showRandomTrivia(){
 showAnswerButton.addEventListener("click", function () {
     answerArea.hidden = false; //表示する
     showAnswerButton.hidden = true;  //隠す
+});
+
+copyButton.addEventListener("click",async function(){
+    const text = `【問題】${currentTrivia.question}
+【答え】${currentTrivia.answer}
+【補足】${currentTrivia.detail}
+【出典】${currentTrivia.source}
+【URL】${appUrl}`;
+    await navigator.clipboard.writeText(text);
+    copyButton.textContent = "コピーしました";
+    setTimeout(function(){
+        copyButton.textContent = "コピー";
+    },2000);
 });
 
 nextButton.addEventListener("click", function(){
