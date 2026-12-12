@@ -15,6 +15,7 @@
     </div>
     <select id="genre-select">
         <option value="all">すべて</option>
+        <option value="favorite">★お気に入り</option>
         <option value="動物">動物</option>
         <option value="言葉">言葉</option>
         <option value="人体">人体</option>
@@ -22,7 +23,10 @@
         <option value="世界史">世界史</option>
         <option value="お酒">お酒</option>
     </select>
-    <p id="genre">動物</p>
+    <div id="genre-row">
+        <p id="genre">動物</p>
+        <button id="favorite">☆</button>
+    </div>
     <p id="question">ラッコは寝るとき流されないようにするためにどうする？</p>
     <button id="show-answer">答えを見る</button>
     <div id="answer-area" hidden>

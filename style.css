@@ -37,6 +37,18 @@ body{
     border-radius: 8px;
     background-color: #fff;
 }
+#genre-row{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+#favorite{
+    font-size: 24px;
+    border: none;
+    background-color: transparent;
+    color: #c9a227;
+    padding: 4px 8px;
+}
 #genre{
     font-size: 14px;
     color: #888;
