@@ -79,5 +79,41 @@
         "genre":"お酒",
         "source": "UK Health Security Agency「Methanol: toxicological overview」https://www.gov.uk/government/publications/methanol-properties-incident-management-and-toxicology/methanol-toxicological-overview",
         "addedAt": "2026-12-11"
+    },
+    {
+        "id":10,
+        "question":"タコの心臓が3つあるのはなぜ？",
+        "answer": "えらに血を通すと勢い（血圧）が下がるため。えら用の2つの心臓と、全身に血を送る1つの心臓で勢いを保っている。",
+        "detail":"2つはえらに血を送り、残りの1つが全身に血を送る。血は銅を含むため、青く見える。",
+        "genre":"動物",
+        "source": "Live Science「Octopuses: Facts about the 8-armed geniuses of the sea」https://www.livescience.com/55478-octopus-facts.html",
+        "addedAt": "2026-12-12"
+    },
+    {
+        "id":11,
+        "question":"コアラは1日のほとんどを寝て過ごす。それはなぜ？",
+        "answer":"主食のユーカリは毒があり、消化に手間がかかるうえ、栄養も少ししか取れないため、寝てエネルギーを節約している。",
+        "detail":"1日のうち18~22時間ほど寝る",
+        "genre":"動物",
+        "source": "National Geographic「Koalas 101」https://www.nationalgeographic.com/animals/mammals/k/koala/",
+        "addedAt": "2026-12-12"
+    },
+    {
+       "id":12,
+       "question":"人の体で一番小さい骨は、どこにある？",
+       "answer":"耳の奥。「アブミ骨」という骨。",
+       "detail":"中耳にある3つの小さな骨の1つで、馬具の鐙（あぶみ）のような形をしている。音の振動を耳の奥に伝える。",
+       "genre":"人体",
+       "source": "KidsHealth（Nemours）「Stapes」https://kidshealth.org/en/kids/word-stapes.html",
+       "addedAt": "2026-12-12"
+    },
+    {
+        "id":13,
+        "question":"「破天荒」の本来の意味は？",
+        "answer":"だれも成し得なかったことを、初めてすること。",
+        "detail":"中国の唐の時代、試験の合格者が出ず「天荒」と呼ばれた土地から初めて合格者が出た故事から。2008年度の文化庁の調査では、「豪快で大胆な様子」と答えた人が64.2%,本来の意味は16.9%だった。",
+        "genre":"言葉",
+        "source":"ジャパンナレッジ「日本語、どうでしょう？ 第141回」https://japanknowledge.com/articles/blognihongo/entry.html?entryid=141",
+    "addedAt": "2026-12-12"
     }
 ]
